@@ -32,11 +32,3 @@ cd csgoverview
 ```sh
 CGO_ENABLED=1 CC=x86_64-w64-mingw32-gcc GOOS=windows GOARCH=amd64 go build -tags static -ldflags "-s -w -H windowsgui"
 ```
-
-#### Required files
-
-Put the font file (`.ttf`) from the repository and the required map overviews
-(next section) into a folder called 'csgoverview' in the user-directory
-(`C:\Users\Name\csgoverview`). You can launch the application from the
-command-line or right-clicking a demo file and selecting 'Open with' to open
-the file with csgoverview.

@@ -10,6 +10,8 @@ sudo dnf install make git golang SDL2{,_gfx,_image,_ttf,_mixer} mingw64-SDL2{,_i
 
 #### Installing SDL2_gfx library
 
+This is probably not necessary anymore.
+
 ```sh
 wget http://www.ferzkopp.net/Software/SDL2_gfx/SDL2_gfx-1.0.4.tar.gz
 tar xf SDL2_gfx-1.0.4.tar.gz

@@ -19,5 +19,5 @@ I did not sign the application - Windows *will* prevent the app from running. [H
 ## v1.0.0+
 
 1. Download latest installer from the [releases page](https://github.com/Linus4/csgoverview/releases).
-1. Install csgoverview using the installer.
+1. Run the installer to install csgoverview.
 1. Right click a demo and select 'Open with' to open it with csgoverview.

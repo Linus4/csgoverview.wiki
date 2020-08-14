@@ -7,7 +7,7 @@
     -framerate float
     	Fallback GOTV Framerate (default -1)
     -overviewdir string
-        Path to overview directory (default "$HOME/.local/share/csgoverview")
+        Path to overview directory (default "$HOME/.local/share/csgoverview/assets/maps")
     -tickrate float
     	Fallback Gameserver Tickrate (default -1)
 

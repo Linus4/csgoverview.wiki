@@ -5,3 +5,4 @@
 * Copy `FileAssociation.nsh` from the [wiki](https://nsis.sourceforge.io/File_Association) to `Include` directory in NSIS installation directory.
 * Don't forget to update `OutFile` in `windows_installer.nsi` and `appVersion` in `app.go` to latest version number.
 * Run NSIS and select `Compile NSI scripts`, then drag and drop `windows_installer.nsi` into the window.
+* Run `CertUtil -hashfile csgoverview_windows_v<version number>.zip SHA256` and list this checksum in `README_WINDOWS.txt`.

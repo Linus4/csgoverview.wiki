@@ -1,23 +1,12 @@
 ## Windows Installation
 
-I did not sign the application - Windows *will* prevent the app from running. [Here is a video](https://streamable.com/y24mq) that shows how to install and use csgoverview.
-
-1. Download latest version from the [releases
-   page](https://github.com/Linus4/csgoverview/releases).
-1. Run `CertUtil -hashfile csgoverview_windows_v<VERSION_NUMBER>.zip SHA256` on the command 
-  line (in the directory where you downloaded the .zip file) and make sure the checksum matches the one provided on the corresponding
-  release page.
-1. Create a folder and extract `csgoverview.exe` into it.
-1. Create a folder called 'csgoverview' in your user directory. (e.g.
-   `C:\Users\Username\csgoverview`)
-1. Move the `.ttf` file from the .zip archive into the csgoverview folder.
-1. Download the overview images from [this
-   repository](https://github.com/zoidbergwill/csgo-overviews) and put them
-   into the csgoverview folder.
-1. Right click a demo and select 'Open with' to open it with csgoverview.
-
-## v1.0.0+
-
 1. Download latest installer from the [releases page](https://github.com/Linus4/csgoverview/releases).
-1. Run the installer to install csgoverview.
-1. Right click a demo and select 'Open with' to open it with csgoverview.
+2. Important: To verify integrity of the installer and the program:
+    - Run `Command Prompt` from Windows Start Menu and navigate to the installer you
+   just downloaded. `d:` switches to D partition (for example) and `cd <dir>` 
+   changes the directory.
+    - Run `CertUtil -hashfile csgoverview_windows_v1.0.0.zip SHA256 | findstr -v "hash"` on the command 
+  line and make sure the checksum matches the one provided [here](https://github.com/Linus4/csgoverview/blob/master/README_WINDOWS.txt).
+    - If the numbers don't match, try downloading the installer again and if they still don't match please let me know in the [chat](https://gitter.im/csgoverview/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) and do NOT install csgoverview.
+3. Run the installer.
+4. Right click a demo and select 'Open with' to open it with csgoverview.

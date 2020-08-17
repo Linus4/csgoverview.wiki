@@ -21,7 +21,7 @@ cd csgoverview
 go build
 ```
 
-### Executable
+### Executable <- not sure about this
 
 You can move or symlink the executable into a directory in your `$PATH` to make
 the program available everywhere on your system.
@@ -32,7 +32,7 @@ Example:
 sudo ln -s /usr/bin/csgoverview <path to cloned repository>/csgoverview
 ```
 
-### Desktop file
+### Desktop file <- not sure about this
 
 In order to add csgoverview to your applications menu, create a `.desktop`
 file (use the path to the executable on your computer in Exec):

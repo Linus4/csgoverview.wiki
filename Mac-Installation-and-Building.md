@@ -1,4 +1,4 @@
-## Mac Installation and Building
+## Mac Installation
 
 ### Dependencies
 

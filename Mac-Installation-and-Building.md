@@ -21,7 +21,7 @@ cd csgoverview
 go build
 ```
 
-### Executable <- not sure about this
+### Executable
 
 You can move or symlink the executable into a directory in your `$PATH` to make
 the program available everywhere on your system.
@@ -29,22 +29,9 @@ the program available everywhere on your system.
 Example:
 
 ```sh
-sudo ln -s /usr/bin/csgoverview <path to cloned repository>/csgoverview
+sudo ln -s <path to cloned repository>/csgoverview /usr/local/bin/csgoverview
 ```
 
-### Desktop file <- not sure about this
-
-In order to add csgoverview to your applications menu, create a `.desktop`
-file (use the path to the executable on your computer in Exec):
-
-```sh
-echo "[Desktop Entry]
-Name=CSGOverview
-Exec=/usr/bin/csgoverview %F
-Type=Application
-Terminal=false
-Categories=Games;" > $HOME/.local/share/applications/csgoverview.desktop
-```
 ### Get overviews
 
 Use [this repository](https://github.com/zoidbergwill/csgo-overviews)

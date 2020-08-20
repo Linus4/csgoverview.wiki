@@ -31,7 +31,7 @@ the program available everywhere on your system.
 Example:
 
 ```sh
-sudo ln -s /usr/bin/csgoverview <path to cloned repository>/csgoverview
+sudo ln -s <path to cloned repository>/csgoverview /usr/bin/csgoverview
 ```
 
 ### Desktop file (Linux)
@@ -42,7 +42,7 @@ file (use the path to the executable on your computer in Exec):
 ```sh
 echo "[Desktop Entry]
 Name=CSGOverview
-Exec=/usr/bin/csgoverview %F
+Exec=/usr/local/bin/csgoverview %F
 Type=Application
 Terminal=false
 Categories=Games;" > $HOME/.local/share/applications/csgoverview.desktop

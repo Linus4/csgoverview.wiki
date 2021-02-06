@@ -31,9 +31,11 @@ cd csgoverview
 
 #### Regenerate rsrc.syso for icon (optional)
 
-Present file automatically included by `go build`:
-https://github.com/akavel/rsrc
-`rsrc -arch amd64 -ico "csgoverview.ico"`
+Present file automatically included by `go build`: https://github.com/akavel/rsrc.
+
+```sh
+rsrc -arch amd64 -ico "csgoverview.ico"
+```
 
 #### Build
 

@@ -10,6 +10,14 @@ brew tap homebrew/cask-fonts
 brew cask install font-dejavu
 ```
 
+### Regenerate rsrc.syso for icon (optional)
+
+Present file automatically included by `go build`: https://github.com/akavel/rsrc.
+
+```sh
+rsrc -arch amd64 -ico "csgoverview.ico"
+```
+
 ### Build
 
 This project uses go modules. Make sure you have go version `1.12` or higher

@@ -57,8 +57,7 @@ Categories=Games;" > $HOME/.local/share/applications/csgoverview.desktop
 ```
 ### Get overviews
 
-Use [this repository](https://github.com/zoidbergwill/csgo-overviews)
-(overviews directory), create a directory with `mkdir -p
+Download overview images from [imgur](https://imgur.com/a/MrDfKuD), create a directory with `mkdir -p
 $HOME/.local/share/csgoverview/assets/maps`  and copy the overviews that you need to
 `$HOME/.local/share/csgoverview/assets/maps`.
 

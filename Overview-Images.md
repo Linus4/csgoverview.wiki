@@ -5,8 +5,9 @@
 Either run the installer from the 
 [releases page](https://github.com/Linus4/csgoverview/releases) again 
 or get the images from 
-[this repository](https://github.com/zoidbergwill/csgo-overviews)
+[imgur](https://imgur.com/a/MrDfKuD)
  and copy them to your `Installation Directory` -> `assets` -> `maps`.
+We use zoidbergwill's tool [csgo-overviews](https://github.com/zoidbergwill/csgo-overviews) to convert CSGO's radar files to jpgs for use in csgoverview.
 
 ### Using alternative images
 

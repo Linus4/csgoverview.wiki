@@ -7,3 +7,5 @@
 * `csgoverview.exe`, `LICENSE` and `DejaVuSans.ttf` must be in the same directory as `windows_installer.nsi`.
 * Run NSIS and select `Compile NSI scripts`, then drag and drop `windows_installer.nsi` into the window.
 * Run `CertUtil -hashfile csgoverview_windows_<version_number>_install.exe SHA256` and list this checksum in `README_WINDOWS.txt`.
+* Merge `dev` into `master` and create a tag in `master`.
+* Create release.

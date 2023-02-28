@@ -1,11 +1,15 @@
 ## Cross-compiling
 
-Using a Fedora 30 machine:
-
-#### Dependencies
+#### Dependencies (Fedora 30)
 
 ```sh
 sudo dnf install make git golang SDL2{,_gfx,_image,_ttf,_mixer} mingw64-SDL2{,_image,_ttf}
+```
+
+#### Dependencies (WSL2 using Debian 11)
+
+```sh
+sudo apt install git golang libsdl2{,-gfx,-image,-ttf}-dev fonts-dejavu mingw-w64
 ```
 
 #### Installing SDL2_gfx library

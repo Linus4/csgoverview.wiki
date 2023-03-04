@@ -46,3 +46,5 @@ rsrc -arch amd64 -ico "csgoverview.ico"
 ```sh
 CGO_ENABLED=1 CC=x86_64-w64-mingw32-gcc GOOS=windows GOARCH=amd64 go build -trimpath -tags static -ldflags "-s -w -H windowsgui"
 ```
+
+You can leave out `-H windowsgui` if you want to launch csgoverview from the command-line and see error messages for debugging.

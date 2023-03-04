@@ -9,7 +9,7 @@ dnf install git golang SDL2{,_gfx,_image,_ttf}-devel dejavu-sans-fonts
 #### Ubuntu
 
 ```sh
-sudo apt install git golang libsdl2{,-gfx,-image,-ttf}-dev fonts-dejavu
+apt install git golang libsdl2{,-gfx,-image,-ttf}-dev fonts-dejavu
 ```
 
 ### Regenerate rsrc.syso for icon (optional)

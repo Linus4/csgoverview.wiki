@@ -20,7 +20,7 @@ rsrc -arch amd64 -ico "csgoverview.ico"
 
 ### Build
 
-This project uses go modules. Make sure you have go version `1.12` or higher
+This project uses go modules. Make sure you have go version `1.18` or higher
 installed. Run `go version` to check.
 
 ```sh
